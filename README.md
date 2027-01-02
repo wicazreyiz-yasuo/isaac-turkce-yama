@@ -8,7 +8,7 @@ Repentance, Repentance+ ve REPENTOGON için hazırlandı. Menüler, eşyalar, ba
 
 > **Oyunu Steam'de mi oynuyorsun?** Modu [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=3864711639) sayfasından indir, güncellemeler kendiliğinden gelir. Bu sayfa, oyunu başka yerden (Epic Games gibi) alanlar için.
 
-### [⬇ Modu indir (v7.4)](https://github.com/wicazreyiz-yasuo/isaac-turkce-yama/releases/latest/download/isaac-turkce-yama.zip)
+### [⬇ Modu indir (v7.5)](https://github.com/wicazreyiz-yasuo/isaac-turkce-yama/releases/latest/download/isaac-turkce-yama.zip)
 
 ## Kurulum
 
